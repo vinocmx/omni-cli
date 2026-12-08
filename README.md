@@ -10,8 +10,8 @@ Each release ships `vinoc-linux-amd64`, `vinoc-linux-arm64`, `vinoc-darwin-arm64
 
 ```bash
 # Linux x86-64 (use vinoc-linux-arm64 or vinoc-darwin-arm64 as needed)
-curl -fsSLO https://github.com/vinocmx/vinoc-cli/releases/latest/download/vinoc-linux-amd64
-curl -fsSLO https://github.com/vinocmx/vinoc-cli/releases/latest/download/SHA256SUMS
+curl -fsSLO https://github.com/vinocmx/omni-cli/releases/latest/download/vinoc-linux-amd64
+curl -fsSLO https://github.com/vinocmx/omni-cli/releases/latest/download/SHA256SUMS
 sha256sum --check --ignore-missing SHA256SUMS   # macOS: shasum -a 256 --check --ignore-missing SHA256SUMS
 chmod +x vinoc-linux-amd64 && sudo mv vinoc-linux-amd64 /usr/local/bin/vinoc
 vinoc --version
